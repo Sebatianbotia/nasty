@@ -141,7 +141,7 @@ export default function PaginaHistorial() {
         
         {/* Filtros */}
         <div className="bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-4 md:p-6 shadow-sm">
-          <form onSubmit={aplicarFiltros} className="flex flex-col md:flex-row gap-4 items-end">
+          <form onSubmit={aplicarFiltros} className="flex flex-col md:flex-row gap-4 items-stretch md:items-end">
             <div className="w-full md:flex-1 space-y-1.5">
               <label className="text-xs font-semibold text-zinc-400 uppercase tracking-wider px-1">Mesa</label>
               <div className="relative">
@@ -151,35 +151,37 @@ export default function PaginaHistorial() {
                   placeholder="Buscar por nombre..."
                   value={busqueda}
                   onChange={(e) => setBusqueda(e.target.value)}
-                  className="w-full bg-zinc-950 border border-zinc-800 rounded-xl pl-9 pr-4 py-2.5 text-sm text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner"
+                  className="w-full bg-zinc-950 border border-zinc-800 rounded-xl pl-9 pr-4 h-[44px] text-sm text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner"
                 />
               </div>
             </div>
             
-            <div className="w-full md:w-auto space-y-1.5 flex-shrink-0">
-              <label className="text-xs font-semibold text-zinc-400 uppercase tracking-wider px-1">Desde</label>
-              <input
-                type="date"
-                value={fechaInicio}
-                onChange={(e) => setFechaInicio(e.target.value)}
-                className="w-full md:w-auto bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-2.5 text-sm text-zinc-200 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner [color-scheme:dark]"
-              />
-            </div>
-            
-            <div className="w-full md:w-auto space-y-1.5 flex-shrink-0">
-              <label className="text-xs font-semibold text-zinc-400 uppercase tracking-wider px-1">Hasta</label>
-              <input
-                type="date"
-                value={fechaFin}
-                onChange={(e) => setFechaFin(e.target.value)}
-                className="w-full md:w-auto bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-2.5 text-sm text-zinc-200 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner [color-scheme:dark]"
-              />
+            <div className="w-full md:w-auto grid grid-cols-2 md:flex gap-4 flex-shrink-0">
+              <div className="space-y-1.5 md:w-48">
+                <label className="text-xs font-semibold text-zinc-400 uppercase tracking-wider px-1">Desde</label>
+                <input
+                  type="date"
+                  value={fechaInicio}
+                  onChange={(e) => setFechaInicio(e.target.value)}
+                  className="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 h-[44px] text-sm text-zinc-200 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner [color-scheme:dark]"
+                />
+              </div>
+              
+              <div className="space-y-1.5 md:w-48">
+                <label className="text-xs font-semibold text-zinc-400 uppercase tracking-wider px-1">Hasta</label>
+                <input
+                  type="date"
+                  value={fechaFin}
+                  onChange={(e) => setFechaFin(e.target.value)}
+                  className="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 h-[44px] text-sm text-zinc-200 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all shadow-inner [color-scheme:dark]"
+                />
+              </div>
             </div>
 
             <div className="w-full md:w-auto flex gap-2 pt-2 md:pt-0">
               <button
                 type="submit"
-                className="flex-1 md:flex-none flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-indigo-500/20"
+                className="flex-1 md:flex-none flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-5 h-[44px] rounded-xl transition-all shadow-lg shadow-indigo-500/20 cursor-pointer"
               >
                 <Filter className="w-4 h-4" />
                 Filtrar
@@ -189,7 +191,7 @@ export default function PaginaHistorial() {
                 <button
                   type="button"
                   onClick={limpiarFiltros}
-                  className="flex items-center justify-center p-2.5 rounded-xl bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white border border-zinc-700/50 transition-colors"
+                  className="flex items-center justify-center h-[44px] w-[44px] rounded-xl bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white border border-zinc-700/50 transition-colors shrink-0 cursor-pointer"
                   title="Limpiar filtros"
                 >
                   <X className="w-4 h-4" />

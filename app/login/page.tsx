@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Lock, User, Loader2, LogIn, Utensils } from "lucide-react";
+import { Lock, User, Loader2, LogIn, Martini } from "lucide-react";
 
 export default function LoginPage() {
   const [username, setUsername] = useState("");
@@ -49,7 +49,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md relative z-10">
         <div className="text-center mb-10">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 mb-6 shadow-[0_0_40px_rgba(99,102,241,0.2)]">
-            <Utensils className="w-8 h-8 text-indigo-400" />
+            <Martini className="w-8 h-8 text-indigo-400" />
           </div>
           <h1 className="text-3xl font-bold text-white tracking-tight mb-2">Sistema de Gestión</h1>
           <p className="text-zinc-400 text-sm">Accede para administrar las mesas y productos.</p>

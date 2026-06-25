@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { LayoutDashboard, Package, History, Utensils, LogOut } from "lucide-react";
+import { LayoutDashboard, Package, History, Martini, LogOut } from "lucide-react";
 
 const NAV_ITEMS = [
   {
@@ -51,7 +51,7 @@ export default function Sidebar() {
       <div className="hidden md:flex px-6 py-8 items-center justify-center border-b border-zinc-800/60">
         <div className="flex items-center gap-3">
           <div className="bg-indigo-600/20 p-2.5 rounded-xl border border-indigo-500/30">
-            <Utensils className="w-6 h-6 text-indigo-400" />
+            <Martini className="w-6 h-6 text-indigo-400" />
           </div>
           <div className="flex flex-col">
             <span className="text-lg font-bold text-zinc-100 tracking-tight leading-tight">Gestión</span>
